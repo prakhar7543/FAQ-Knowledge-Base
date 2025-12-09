@@ -1,0 +1,20 @@
+{
+  "faqs": [
+    {
+      "question": "How do I reset my device?",
+      "answer": "Hold the reset button for 10 seconds until the indicator blinks."
+    },
+    {
+      "question": "Why is the red light blinking?",
+      "answer": "It usually indicates overheating or internal malfunction."
+    },
+    {
+      "question": "How can I update the software?",
+      "answer": "Go to Settings → Software Update and follow the instructions."
+    },
+    {
+      "question": "Device is heating too much. What should I do?",
+      "answer": "Clean air vents and avoid placing the device in direct sunlight."
+    }
+  ]
+}

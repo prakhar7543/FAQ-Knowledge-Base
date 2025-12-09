@@ -1,0 +1,29 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.searchBar input {
+  padding: 13px;
+  width: 95%;
+  margin: auto;
+  border-radius: 6px;
+  border-style: solid;
+  border-color: #a9a9a9bf;
+  margin-bottom: 20px;
+  border-width: thin;
+}
+
+.faqQuestion {
+  border: 1px solid #9e9e9ed9;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: start;
+  font-weight: 600;
+}
+
+input::placeholder{
+  font-size: medium;
+}
